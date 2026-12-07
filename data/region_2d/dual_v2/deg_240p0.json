@@ -1,0 +1,17 @@
+{
+  "deg": 240.0,
+  "theta": 4.1887902047863905,
+  "d0": -0.5000000000000004,
+  "d1": -3.4641016151377535,
+  "kappa": 4.0,
+  "N": 6,
+  "L": 16,
+  "L_guard": 48,
+  "point_cost": 0.501516,
+  "master": 0.500096,
+  "min_guard": -2.84e-06,
+  "min_strip": -10.0,
+  "gap": 0.00142,
+  "iterations": 9,
+  "status": "HarvestedBestGap"
+}

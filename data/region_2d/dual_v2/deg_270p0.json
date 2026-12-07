@@ -1,0 +1,14 @@
+{
+  "deg": 270.0,
+  "theta": 4.71238898038469,
+  "d0": 0.0,
+  "d1": -4.0,
+  "kappa": 4.0,
+  "N": 6,
+  "L": 16,
+  "L_guard": 48,
+  "point_cost": 0.0,
+  "master": 0.0,
+  "iterations": 0,
+  "status": "ExactPositivity"
+}
